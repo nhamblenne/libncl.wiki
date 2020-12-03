@@ -1,1 +1,1 @@
-# NCL syntactical structure
+# NCL Syntactical Structure
