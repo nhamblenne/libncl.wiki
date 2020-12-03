@@ -4,3 +4,4 @@ The language is still in its design phase.  Currently available documentations o
 
 * [design notes](DesignNotes)
 * [lexical structure](LexicalStructure)
+* [syntactical structure](SyntacticalStructure)
